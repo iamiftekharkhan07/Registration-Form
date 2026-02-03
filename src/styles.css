@@ -1,0 +1,88 @@
+/* You can add global styles to this file, and also import other style files */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+hr {
+  margin: 15px 0;
+}
+
+form, :host {
+  display: block;
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Labels & text spacing */
+br {
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 6px 0 14px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.15);
+}
+
+/* Radio & checkbox group */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+input[type="radio"] + span,
+input[type="checkbox"] + span {
+  margin-right: 15px;
+}
+
+/* Submit button */
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.05s;
+}
+
+input[type="submit"]:hover {
+  background: #4338ca;
+}
+
+input[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+/* Message box */
+div[innerHTML] {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  background: #f3f4f6;
+  font-size: 14px;
+}
